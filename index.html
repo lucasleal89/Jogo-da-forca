@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo forca</title>
+    <script src="rac.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .game-container {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            width: 350px;
+        }
+
+        canvas {
+            border-bottom: 2px solid #333;
+            margin-bottom: 20px;
+        }
+
+        .letras-container {
+            font-size: 2rem;
+            letter-spacing: 10px;
+            margin: 20px 0;
+            font-weight: bold;
+            text-transform: uppercase;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .letra-slot {
+            display: inline-block;
+            width: 40px;
+            border-bottom: 2px solid #333;
+            text-align: center;
+        }
+
+        input {
+            padding: 10px;
+            width: 50px;
+            text-align: center;
+            font-size: 1.2rem;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 1rem;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background-color: #218838;
+        }
+
+        #btn-reiniciar {
+            background-color: #007bff;
+        }
+
+        #btn-reiniciar:hover {
+            background-color: #0056b3;
+        }
+
+        #mensagem {
+            font-weight: bold;
+            margin-top: 15px;
+            color: #d9534f;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="game-container">
+        <h1>Jogo da forca(beta)</h1>
+        
+        <canvas id="forcaCanvas" width="200" height="250"></canvas>
+
+        <div id="palavraContainer" class="letras-container"></div>
+
+        <div class="controles">
+            <input type="text" id="letraInput" maxlength="1" placeholder="Letra">
+            <button id="btnChutar">Chutar</button>
+        </div>
+
+        <p id="statusMensagem"></p>
+        <button id="btnReiniciar" class="hidden">Jogar Novamente</button>
+    </div>
+
+   
+</body>
+</html>
